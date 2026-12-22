@@ -1,0 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Static HTML site: no framework, dependencies or build command.
+# The files are published as they are from the repository root.
+[build]
+  publish = "."
+
+# The page is SoperCyber.html and there is no index.html,
+# so serve it at the site's home URL.
+[[redirects]]
+  from = "/"
+  to = "/SoperCyber.html"
+  status = 200
